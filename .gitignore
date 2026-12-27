@@ -1,0 +1,22 @@
+# Visual Studio dosyalari
+.vs/
+*.user
+*.suo
+
+# Derleme dosyalari
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# SQLite veritabani dosyalari
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Gecici dosyalar
+*.tmp
+*.log
